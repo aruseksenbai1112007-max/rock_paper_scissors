@@ -1,0 +1,29 @@
+{
+    "name": "Aru",
+    "stats": {
+        "wins": 0,
+        "losses": 2,
+        "draws": 0
+    },
+    "move_count": {
+        "rock": 2,
+        "paper": 5,
+        "scissors": 2
+    },
+    "history": [
+        {
+            "date": "2026-12-13 19:29",
+            "rounds": 7,
+            "player_score": 0,
+            "computer_score": 3,
+            "winner": "computer"
+        },
+        {
+            "date": "2026-12-13 19:29",
+            "rounds": 2,
+            "player_score": 0,
+            "computer_score": 1,
+            "winner": "computer"
+        }
+    ]
+}
