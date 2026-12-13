@@ -39,7 +39,7 @@ python rock_paper_scissors.py
 
 Main menu
 
-![Main menu](screenshots/1_menu.png)
+![Main menu](rock_paper_scissors/screenshots/1_menu.png)
 
 A match of 3 rounds
 
