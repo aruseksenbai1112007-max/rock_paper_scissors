@@ -43,15 +43,15 @@ Main menu
 
 A match of 3 rounds
 
-![Match](screenshots/2_match.png)
+![Match](rock_paper_scissors/screenshots/2_match.png)
 
 Statistics and history
 
-![Statistics](screenshots/3_statistics.png)
+![Statistics](rock_paper_scissors/screenshots/3_statistics.png)
 
 Input validation
 
-![Validation](screenshots/4_validation.png)
+![Validation](rock_paper_scissors/screenshots/4_validation.png)
 
 ## Project structure
 
