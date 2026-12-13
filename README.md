@@ -22,7 +22,7 @@ The player plays matches against the computer. The program keeps statistics and 
 ## How to run
 
 ```bash
-git clone https://github.com/aruseksenbai1112007-max/Rockpaperscissors.git
+git clone https://github.com/aruseksenbai1112007-max/rock_paper_scissors.git
 cd <repository-folder>
 python rock_paper_scissors.py
 ```
